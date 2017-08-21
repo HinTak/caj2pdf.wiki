@@ -6,7 +6,7 @@
 
 ## 目录
 
-- CAJ 和 HN
+- [CAJ 和 HN](https://github.com/JeziL/caj2pdf/wiki/CAJ-%E5%92%8C-HN)
 - 文件基本信息与大纲
   - 页面数和大纲项目数
   - 大纲项目
