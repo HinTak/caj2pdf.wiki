@@ -85,6 +85,6 @@ mutool clean pdf.tmp output.pdf
 
 根据[大纲项目](https://github.com/JeziL/caj2pdf/wiki/%E6%96%87%E4%BB%B6%E5%9F%BA%E6%9C%AC%E4%BF%A1%E6%81%AF%E4%B8%8E%E5%A4%A7%E7%BA%B2#%E5%A4%A7%E7%BA%B2%E9%A1%B9%E7%9B%AE)一节中得到的信息，即可构造出完整的树状大纲结构，然后用 [PyPDF2](https://github.com/mstamy2/PyPDF2) 添加 Outlines 字典对象和每个 outline item 字典对象（参考 [PDF Reference, version 1.7](https://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/pdf_reference_1-7.pdf) 第 8.2.2 节 Document Outline），并在 Catalog 对象中添加相应的 `/Outlines` 字段。
 
-具体实现上，采用二叉树（左孩右兄）代表大纲项目的层级树状结构，从而方便地找到父子兄弟节点并构建字典对象，见 [`utils.add_outlines`](https://github.com/JeziL/caj2pdf/blob/master/utils.py#L132) 方法。
+具体实现上，采用二叉树（左孩右兄）代表大纲项目的层级树状结构，从而方便地找到父子兄弟节点并构建字典对象，见 [`utils.add_outlines`](https://github.com/JeziL/caj2pdf/blob/master/utils.py#L135) 方法。
 
 
