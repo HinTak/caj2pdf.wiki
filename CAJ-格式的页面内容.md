@@ -5,17 +5,7 @@ CAJ 格式的页面数据以 PDF body 的形式存储。其起始地址 `addr` �
 1. 读偏移量 0x14 处的 int 值 `addr_ptr`
 2. 读偏移量 `addr_ptr` 处的 int 值 `addr`
 
-紧接 PDF body 为形如以下的 XML 数据，通过寻找 XML 文件头即可确定 PDF body 的结束地址。
-
-```xml
-<?xml version="1.0" encoding="gb2312"?>
-<FileProperty-Package>
-    <DOI>CNKI:CDMD:1.1013.007886</DOI>
-    <SCODE>C029</SCODE>
-    <PCODE>CRFD</PCODE>
-    <DURL>http://gongjushu.cnki.net/dict/</DURL>
-</FileProperty-Package>
-```
+通常，紧接 PDF body 为一段 XML 数据，通过寻找 XML 文件头即可确定 PDF body 的结束地址，但部分文件（[样本](http://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CDFD&dbname=CDFDLAST2015&filename=1014086771.nh&v=MjI1NzFMcnBFYlBJUjhlWDFMdXhZUzdEaDFUM3FUcldNMUZyQ1VSTDJlWmVkckZpSG1VcnJPVkYyNkdyT3dHTmI=)）的尾部是一段错误信息。为增强兼容性，寻找文件中最后一个 PDF Object 结束标识 `endobj` 为 PDF body 的结束地址。
 
 ## caj2pdf 的实现细节
 
@@ -51,7 +41,7 @@ endobj
 
 ### 添加根 Pages 字典
 
-尽管可以找到根 Pages 字典的对象编号，但该对象并不存在，因此需要手动添加。
+尽管可以找到根 Pages 字典的对象编号，但在相当一部分文件中该对象并不存在，因此首先判断是否存在该对象，如果不，则按下述步骤手动添加。
 
 首先找到根 Pages 字典对象的所有子对象 `kids[]`：在 PDF Body 中查找所有 `/Kids` 字段，找到该字段所在字典的对象编号，依次添加到 `kids[]`。
 
