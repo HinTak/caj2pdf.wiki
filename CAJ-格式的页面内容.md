@@ -31,13 +31,15 @@ CAJ 格式的页面数据以 PDF body 的形式存储。其起始地址 `addr` �
 然后添加 PDF object：
 
 ```
-1 0 obj
+catalog_obj_no 0 obj
 <<
 /Type /Catalog
 /Pages root_pages_id 0 R
 >>
 endobj
 ```
+
+其中 `catalog_obj_no` 为 Catalog 字典对象的编号。为防止与已有的对象编号冲突，目前采取的办法是遍历 1~9999，寻找第一个未被使用的编号。
 
 ### 添加根 Pages 字典
 
