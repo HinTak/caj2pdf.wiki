@@ -63,7 +63,7 @@ $ nm -C -D /mnt/usr/lib/libreaderex_x64.so  | grep ' T ' | grep ::Decode  | uniq
 ```
 
 Of primary interests are perhaps the `CImageAutoLoad` class `and CImage`. We can look at them in further details
-with:
+with (requires binutils 2.32+ Feb 2019):
 
 ```
 $ objdump -C --disassemble="CImageAutoLoad::PrepareImage()"  /mnt/usr/lib/libreaderex_x64.so
