@@ -72,7 +72,7 @@ $ objdump -C --disassemble="CImage::DecodeJbig(void*, unsigned int, unsigned int
 
 ### Licensing issues?
 
-The Linux shared library contains 9549 public symbols (30 times more than, and unlike the only ~300 in the Windows version).
+The Linux shared library contains 8716 public symbols (30 times more than, and unlike the only ~300 in the Windows version).
 
 ## The windows DLL, static analysis
 
