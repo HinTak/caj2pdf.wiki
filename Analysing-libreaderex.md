@@ -73,6 +73,7 @@ $ objdump -C --disassemble="CImage::DecodeJbig(void*, unsigned int, unsigned int
 ### Licensing issues?
 
 The Linux shared library contains 8716 public symbols (30 times more than, and unlike the only ~300 in the Windows version).
+It appears to contain a significant part of Xpdf/libpoppler, FreeType, Zlib, LittleCMS, libjpeg, Ppenssl, Kakadu, to name a few; without acknowledging them.
 
 ## The windows DLL, static analysis
 
