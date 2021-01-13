@@ -10,12 +10,12 @@ HN 格式的内容数据分为两部分：页面索引和页面数据。页面�
 struct page_index {
     int text_offset;    // 页面文字偏移量
     int text_length;    // 页面文字数据长度
-    short unknown_index1;
+    short images_per_page;
     short unknown_index2;
     int unknown[2] = {0, 0};
 }
 ```
-*注：其中 `unknown_index1` 和 `unknown_index2` 似与页面的页码有关。*
+*注：其中 `images_per_page`值为从 1 开始的整数。 `unknown_index2` 似与页面的页码有关。*
 
 ### 页面数据
 
@@ -35,7 +35,7 @@ struct page {
 }
 ```
 
-其中，当 `page_type` 为 2 时，已确定图像数据以完整的 JPEG 文件交换格式储存。其他取值所代表的意义，**可能**如下表所示：
+其中，当 `page_type` 为 1, 2 时，已确定图像数据以完整的 JPEG 文件交换格式储存。其他取值所代表的意义，如下表所示：
 
 |page_type|图像数据格式|
 |:---:|---|
@@ -66,4 +66,4 @@ default:
     goto LABEL_2;
 }
 ```
-目前 `page_type` 为 2 的情况可成功提取页面图像， `page_type` 为 0 的情况未能成功解码，其他情况暂时没有在样本中遇到。
+目前 `page_type` 为 0, 1, 2, 3 的情况可成功提取页面图像， `page_type` 为 4暂时没有在样本中遇到。
