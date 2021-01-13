@@ -1,6 +1,6 @@
 ## HN-格式的页面数据
 
-`CAJFILE_FindAllTextExW1`, `CAJFILE_GetPageTextW`, `CAJFILE_ReleaseSelTextResultW` and `CAJFILE_SelectTextExW` in cajviewer
+`CAJFILE_FindAllTextExW1`, `CAJFILE_GetPageTextW`, and `CAJFILE_SelectTextExW` in cajviewer
 eventually calls `WITS_21_S72::GetPageTextW`, and `WITS_21_S72::FindStringEx`,
 which then calls `WITS_21_S72::GetFirstCChar` and `WITS_21_S72::GetNextCChar`.
 
