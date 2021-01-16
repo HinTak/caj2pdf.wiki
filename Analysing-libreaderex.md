@@ -76,6 +76,9 @@ The Linux shared library contains 8716 public symbols (30 times more than, and u
 It appears to contain a significant part of Xpdf/libpoppler (many class names prepended with "G" to hide their similarity),
 FreeType, Zlib, LittleCMS, libiconv, libjpeg, Openssl, Kakadu, to name a few; without acknowledging them.
 
+It is also interesting that there are a few spelling mistakes in C++ class names: `CArrawCmdObj` / `CArrawLineCmdObj` / `CParseRigths`
+(should be `Arrow` and `Rights`).
+
 ## The windows DLL, static analysis
 
 The Windows CAJViewer is rather less interesting, as it uses import libraries and ordinals. The viewer only uses 93 of the 343 and 356 public symbols in the two
