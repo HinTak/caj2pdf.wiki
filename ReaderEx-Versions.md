@@ -18,10 +18,10 @@
     b4f9a52cf3366266445981f96a3d88ff  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.0.3.exe	2.3.3982.0_x64/ReaderEx_x64.dll
     09a1b9b553abb6127900d328ca8895db  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.0.11.exe	2.3.3982.0_x64/ReaderEx_x64.dll
     e45b45af6e09a3d11f2baed48147a473  download.cnki.net/CAJViewer 7.3.141.self.exe	2.3.3983.0/ReaderEx.dll
-    ba985cc8023e200485f53d57066e9509  download.cnki.net/CAJViewer 7.3.150.self.exe
-    bdba985a5829f6c23eb8a16429f37383  download.cnki.net/CAJViewer 7.3.150.Simple.self.exe
-    3f0ae8d0fe558537d7e65a7bb8695cef  download.cnki.net/cnkiexpress/cnkiexpress_0.1.19_amd64.deb
-    12e7703df1c82e5fecf1c5d772634af2  download.cnki.net/cnkiexpress/cnkiexpress_0.1.20_amd64.deb
-    54e209e75cf3706969c458024dfa479a  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.1.19.exe
-    98c1f517c1f1a1f84d841ae4ea106569  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.1.20.exe
+    ba985cc8023e200485f53d57066e9509  download.cnki.net/CAJViewer 7.3.150.self.exe	2.3.3999.0/ReaderEx.dll
+    bdba985a5829f6c23eb8a16429f37383  download.cnki.net/CAJViewer 7.3.150.Simple.self.exe	2.3.3999.0/ReaderEx.dll
+    3f0ae8d0fe558537d7e65a7bb8695cef  download.cnki.net/cnkiexpress/cnkiexpress_0.1.19_amd64.deb	2.3.4001_cnkiexpress_0.1.20
+    12e7703df1c82e5fecf1c5d772634af2  download.cnki.net/cnkiexpress/cnkiexpress_0.1.20_amd64.deb	2.3.4001_cnkiexpress_0.1.20
+    54e209e75cf3706969c458024dfa479a  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.1.19.exe	2.3.4001.0/ReaderEx_64.dll
+    98c1f517c1f1a1f84d841ae4ea106569  download.cnki.net/cnkiexpress/全球学术快报 Setup 0.1.20.exe	2.3.4001.0/ReaderEx_64.dll
 ```
